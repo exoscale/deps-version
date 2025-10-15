@@ -1,7 +1,7 @@
 (ns exoscale.deps-version
   (:require [clojure.string :as str]
             [clojure.spec.alpha :as s]
-            [clojure.tools.deps.alpha.util.dir :as td]
+            [clojure.tools.deps.util.dir :as td]
             [clojure.string :as str]
             [clojure.java.io :as io]))
 
